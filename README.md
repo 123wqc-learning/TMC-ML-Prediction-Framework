@@ -10,8 +10,7 @@ This repository contains the source code, dataset, and software demonstration fo
 * `new_data.xlsx`: The **Independent External Validation Set (n=16)**, used strictly for testing model generalizability.
 * `main.py`: The complete Python script for data preprocessing, ML modeling (Gradient Boosting, XGBoost, etc.), benchmarking, and automatic model selection.
 
-### 2. Visualization & Interpretability (Reproducing Figures)
-* `visualization_analysis.py`: Generates the **Feature Importance & Radar Chart** summary (corresponding to Figure X in the manuscript). It unifies feature contributions across multiple targets.
+### 2. Visualization & Interpretability
 * `ice_visualization.py`: Generates **Individual Conditional Expectation (ICE) plots** with publication-quality styling, analyzing the non-linear effects of key manufacturing parameters.
 
 ### 3. Software Application
